@@ -1,0 +1,6 @@
+.github-account
+.orca/
+node_modules/
+*.sqlite*
+*.local.json
+.DS_Store

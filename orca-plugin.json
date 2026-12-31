@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 2,
+  "id": "perchwire",
+  "publisher": "xvhuan",
+  "name": "栖线 · Perchwire",
+  "version": "0.1.0",
+  "description": "将 GitHub PR 和 Issue 动态送到 Orca Bot。Route GitHub updates to a dedicated Orca Bot chat for each PR or issue.",
+  "license": "MIT",
+  "screenshots": [
+    {
+      "path": "assets/orca.png",
+      "alt": "Perchwire in the Orca sidebar with a Bot selected and three GitHub updates",
+      "caption": "接收设置与最近动态（演示数据） / Delivery and recent activity with sample data"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.328"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "perchwire",
+        "title": "Perchwire",
+        "icon": "bell",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ]
+}
